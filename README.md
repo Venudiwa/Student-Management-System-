@@ -31,9 +31,8 @@ This Power BI dashboard is designed to analyze and monitor student enrollment, c
 
 ## Project Purpose
 
-The goal of this dashboard is to simplify student data management and provide actionable insights for academic and operational improvement.
+The goal of this dashboard is to simplify student data management and provide actionable insights for academic and operational         improvement.
 
 ## Author
-venugopal
 
 Venu Gopal
